@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there! 👋 I'm Valeria Lisset
 
-<!--
-**SunnyWiltshire/SunnyWiltshire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 **CMI Analyst Intern @ Heineken México**
 
-Here are some ideas to get you started:
+🎓 Information Technology Student at UANL (FACPYA)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 Passionate about Data Analytics, Business Intelligence, and Digital Transformation.
+
+## 🛠 Tech Stack
+
+- Python
+- SQL
+- Power BI
+- Excel
+- Databricks
+- Git & GitHub
+
+## 🌱 Currently Learning
+
+- Apache Spark
+- Databricks
+- Data Engineering
+
+## 📫 Connect with me
+
+- 💼 LinkedIn: https://linkedin.com/in/TU-LINK
+- 📧 Email: valelissmtzg05@gmail.com
